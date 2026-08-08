@@ -30,3 +30,4 @@ dist/
 
 # AI Studio export artifacts (not needed in repo)
 src/assets/images/
+.ais-manifest.json

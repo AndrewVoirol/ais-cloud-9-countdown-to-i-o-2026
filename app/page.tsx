@@ -43,8 +43,8 @@ declare global {
   }
 }
 
-// Live countdown — Google I/O 2026 is August 7, 2026
-const IO_DATE = new Date('2026-08-07T10:00:00-07:00'); // 10am PT kickoff
+// Live countdown — Google I/O 2026 was May 19–20, 2026
+const IO_DATE = new Date('2026-05-19T10:00:00-07:00'); // 10am PT kickoff
 
 function useCountdown() {
   const [now, setNow] = useState<Date | null>(null);
